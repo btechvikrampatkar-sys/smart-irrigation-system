@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Irrigation</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>Smart Irrigation</h1>
+
+  <div class="card">
+    <h2>Soil Moisture</h2>
+    <p id="soil">--</p>
+  </div>
+
+  <div class="card">
+    <h2>Temperature &amp; Humidity</h2>
+    <p id="temp">--</p>
+    <p id="hum">--</p>
+  </div>
+
+  <div class="card">
+    <h2>Water Pump</h2>
+    <a href="/toggle_relay"><button class="btn %RELAY_CLASS%">%RELAY_BTN%</button></a>
+    <p class="status">Status: %RELAY_STATUS%</p>
+  </div>
+
+  <div class="card">
+    <h2>Automatic Mode</h2>
+    <a href="/toggle_auto"><button class="btn %AUTO_CLASS%">%AUTO_BTN%</button></a>
+    <p class="status">Status: %AUTO_STATUS%</p>
+  </div>
+
+  <script src="/script.js"></script>
+</body>
+</html>
